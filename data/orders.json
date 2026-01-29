@@ -1,0 +1,19 @@
+[
+  {
+    "order_id": 201,
+    "cust_id": 10,
+    "amount": 600,
+    "cat": "clothes",
+    "date": "11-feb",
+    "time": 1600
+  },
+
+  {
+      "order_id": 202,
+    "cust_id": 15,
+    "amount": 700,
+    "cat": "books",
+    "date": "15-feb",
+    "time": 1200
+  }
+]

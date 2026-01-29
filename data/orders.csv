@@ -1,0 +1,8 @@
+ord_id,cust_id,ord_amt,prd_cat,ord_date,ord_time
+101,01,400,"books", 1-jan-2021,9 PM
+102,02,4000,"laptops", 2-jan,8 AM
+103,66,900,"books", 3-jan,7 AM
+105,01,70300,"jewellery",6-jan,1900
+112,02,4000,"clothes", 2-jan,2100
+123,66,880,"books", 3-feb,4 PM
+135,01,999,"laptops",6-mar-2021,6 PM
