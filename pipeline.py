@@ -1,5 +1,8 @@
 import pandas as pd
-import sqlite3
+import sqlite3, json
+
+with open("config.json") as f:
+    config = json.load(f)
 
 def load_data(path):
     df = pd.read_csv(path)
@@ -33,12 +36,12 @@ def transform_data(df):
     df.loc[(df.ord_amt>=100), 'amount_bucket'] = 'med'
     df.loc[df.ord_amt>=500, 'amount_bucket'] = 'high'
     return df
-def load_to_db(df, db_path = 'orders.db'):
+def load_to_db(df, db_path = config['database']):
     conn = sqlite3.connect(db_path)
     df.to_sql("orders", conn, if_exists="replace", index = False)
     conn.close()
 def run_pipeline():
-    df = load_json('data/orders.json')
+    df = load_json(config['input_json'])
     df = map_schema(df)
     df = clean_data(df)
     df = transform_data(df)

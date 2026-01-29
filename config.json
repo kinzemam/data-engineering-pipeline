@@ -1,0 +1,5 @@
+{
+    "input_csv": "data/orders.csv",
+    "input_json": "data/orders.json",
+    "database": "orders.db"
+}
